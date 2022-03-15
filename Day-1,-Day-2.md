@@ -35,7 +35,7 @@ const article = document.getElementById('electriccars');
 
 article.dataset.columns; // "3"
 article.dataset.indexNumber; // "12314"
-**// 주의! 대시는 camelCase로 변환**
+// 주의! 대시는 camelCase로 변환
 article.dataset.parent; // "cars"
 ```
 
