@@ -1,8 +1,6 @@
-# Day 1 **JavaScript Drum Kit**
+# Day 1 JavaScript Drum Kit
 
 ## `<kbd>` : 키보드 입력 요소
-
-![스크린샷 2022-03-04 오후 8.21.36.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a149c069-92b4-4a39-a84a-925664dee472/스크린샷_2022-03-04_오후_8.21.36.png)
 
 사용자의 입력을 나타내기 위한 폰트
 
@@ -43,7 +41,7 @@ article.dataset.parent; // "cars"
 
 각 속성은 문자열이고 읽기 및 쓰기 가능
 ---
-# Day 2 **JS and CSS Clock**
+# Day 2 JS and CSS Clock
 
 ## transition-timing-function
 
