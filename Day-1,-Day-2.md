@@ -40,7 +40,8 @@ article.dataset.parent; // "cars"
 ```
 
 각 속성은 문자열이고 읽기 및 쓰기 가능
----
+
+
 # Day 2 JS and CSS Clock
 
 ## transition-timing-function
